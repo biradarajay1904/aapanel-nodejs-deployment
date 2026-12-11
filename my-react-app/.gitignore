@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+dist/
+dist_new/
+dist[0-9]*/
+dist_bad/
+*.log
+.DS_Store
